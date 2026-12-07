@@ -1,1 +1,1 @@
-
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "morphx:item/soul_stone" } }
