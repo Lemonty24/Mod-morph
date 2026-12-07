@@ -1,1 +1,19 @@
-
+{
+  "schemaVersion": 1,
+  "id": "morphx",
+  "version": "${version}",
+  "name": "Mob Morph Ex",
+  "description": "Kumpulkan jiwa mob, berubah jadi mob itu, dan pakai kekuatannya. Port dari addon Bedrock Mob Morph Ex.",
+  "authors": ["Pembuat Mob Morph Ex"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.morphx.MorphX"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "${mc_range}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
